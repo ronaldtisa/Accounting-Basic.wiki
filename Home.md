@@ -20,3 +20,9 @@ Welcome to the Accounting-Basic
 ***
 1. This project was programmed by me a non-programmer 
 > Its fuckin' hard 
+
+
+***
+## Release
+***
+[Beta download V1.0.1 ](https://github.com/ronaldtisa/Accounting-Basic/releases/tag/beta1)
